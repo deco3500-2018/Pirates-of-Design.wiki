@@ -3,6 +3,92 @@ As mentioned in the W01P15 Domain Research, everyone is supposed to have the sam
 # Domain Space
 The causes that establish this issue are likely to be a multi-factorial cause such as traveling distance, lack of quality healthcare, limited services, rural culture, and others. One solution cannot be effective to solve all the issues. Traveling distance factor was found as the strongest cause of the general health care issue in rural areas. There are several technologies that already exist and apply to support the health care in rural areas, for example, telemedicine, it remotely provides health care which has solved the traveling distance problem. However, some of the technologies are not adequate enough to be applied due to limited technology resources in rural areas. Moreover, to apply such system, it requires an abundance amount of prerequisites (Papali, 2016) such as the human resource for task-shifting, costs for proper training and cooperation between all levels of the health system. In consideration of the factor that there is no single solution that could solve all the problems regarding the healthcare in rural areas, our team will try to solve the limitation of the connectivity between people in rural areas and doctors in urban areas.
 
+# Plan of Work
+`<table style="text-align:center">
+<thead>
+<tr>
+<th>Week</th>
+<th>Phase</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>6</td>
+<td>Initial Requirement and Design</td>
+<td>
+- Research the areas of healthcare system <br/>
+- Brainstorm ideas
+</td>
+</tr>
+
+<tr>
+<td>7</td>
+<td>Initial Requirement and Design</td>
+<td>
+- Research more narrowed area of healthcare system <br/>
+- Interview real users that has adequate knowledge of healthcare system <br/>
+- Brainstorm and Evaluate the ideas
+</td>
+</tr>
+
+<tr>
+<td>8</td>
+<td>Initial Requirement and Design</td>
+<td>
+- Start making sketches and low fidelity mockups <br/>
+- Seek out real user for testing <br/>
+- Have the requirement for technology that want to be applied
+</td>
+</tr>
+
+<tr>
+<td>9</td>
+<td>Prototype and Evaluation</td>
+<td>
+- User Testing <br/>
+- Start making the high fidelity mockup <br/>
+- Initiate the interactive prototype framework
+</td>
+</tr>
+
+<tr>
+<td>10</td>
+<td>Prototype and Evaluation</td>
+<td>
+- Analyse the feedback and testing results <br/>
+- Re-iterate fidelity mockup <br/>
+- Exploring the interactive prototype environment
+</td>
+</tr>
+
+<tr>
+<td>11</td>
+<td>Iteration and Evaluation</td>
+<td>
+Design Sprints, including Reflect, Ideate, Prototype, Testing, Implement.
+
+</td>
+</tr>
+
+<tr>
+<td>12</td>
+<td>Iteration and Evaluation</td>
+<td>Design Sprints, including Reflect, Ideate, Prototype, Testing, Implement.
+</td>
+</tr>
+
+<tr>
+<td>13</td>
+<td>Final Prototype</td>
+<td>
+- Latest implementation sprint for interactive prototype <br/>
+- Create documentation</td>
+</tr>
+</tbody>
+
+</table>`
+
 # Team
  
 The project will work in agile environment where every team members will participate based on their chosen tasks. The chosen tasks is not based on their strongest and most comfortable areas, but it is based on the person willingly to participate in the area. Our group want to improve our skills and knowledge based on the area that we chose. Below is a list of team members and their chosen task.
