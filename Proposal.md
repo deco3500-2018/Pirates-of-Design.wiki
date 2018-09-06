@@ -152,6 +152,25 @@ Design Sprints, including Reflect, Ideate, Prototype, Testing, Implement.
 
 </table>`
 
+## Major Milestone
+
+1. Initial Requirements and Design
+By week 8, our team will conduct more narrowed research and interviews to people that have more knowledge regarding the healthcare system in rural areas in order to answer several questions to asked, like how the rural health care system works, what is the real issues in the rural health care, what motivations that could drive urban people to volunteer in supporting rural health care, how to apply persuasive technology in our platform, etc. Our team also will look at many user cases in more narrowed medical areas and rural areas. This user cases are discovered in order for our team to know the real need and pain points from the rural healthcare itself. The personas described above could be discover more deeply in this stage as we discover (or narrow) wide range of target users. 
+The research that will be conducted will be focused on qualitative insights where we expect to gain more insights on what the issues are and the likely possible solutions that we could create to overcome the issues. Our team will generate a complete low fidelity or rough sketch of our project’s mockup including the project flow. By having low fidelity / rough sketch, our team will be able to decide on specific requirement and features of the platform. The wireframes developed at this stage are not final and there will definitely be iterations based on the user testing that will be conducted after week 8. By achieving this milestone, it also gives our team possibilities to discover and observe wide range of technologies genres.
+
+2. Prototype and Evaluation
+By week 10, our team intends to conduct the testing mentioned above and iterate the prototype based on the results of the testing. The testing to be used to test this mockups are moderated usability testing and A/B testing. Our team chose moderated usability testing (or called as Guerilla testing) to know exactly how our the users behave on our product. Like mentioned above, persuasive design have goals to see if the platform could change the person’s behavior. Our team would like to test if our discoveries from research has improve our platform as persuasive technology. After the guerilla testing, we also would like to know the user’s feedback by asking several questions. The questions that are asked need to be not biased and clear in order to gain the person point of view.
+Our team also chose A/B Testing because we would like to know user’s preference over our mockup/product flow if we gave them more than one option of the product flow or wireframes. The testing types could be added in later stage of design development as we would discover the development issue throughout the process. We would also apply the high fidelity mockup in order to get better visual which improve usability testing where the participants are likely to behave naturally as if they interacting with normal product. At this stage, our team also will start initiate the interactive prototype based on the technology discovery on the last milestone, for example to initiate and learn the framework of the website platform or mobile platform, etc.
+ 
+3. Iteration and Evaluation
+
+By week 11 & 12, our team will already have the user testing results from the previous week. Both mockups and interactive prototype will be iterated based on the user testing feedback and results. Our team intend to run the iteration twice, in week 11 and week 12. In each week, our team would apply the techniques of design sprint to improve the product because the time span to iterate is limited to one week. We could not said the exact way to do the evaluation because the evaluation will be based on the issue from the previous user testing found. The outcome from the latest iterations and evaluations in this milestone will be the final high fidelity mockup/prototype. At this stage, we will also develop the interactive prototype in parallel to achieve the goals in week 13.
+
+4. Final Prototype
+
+By week 13, we would have a final proof-of-concept prototype that have the ability to do certain functions that represent our project description as mentioned above. It will be adequate enough to simulate the product flow and get the user’s to understand our project goals. The final proof-of-concept prototype is the result by many iteration of mockups and wireframe that reflects on both the platform’s and the user’s needs. Aside from the final prototype, our team will also produce the documentation of the design process that we do for the project. The documentation will include all the design process journey and the reflection of each iteration of the product. 
+
+
 # Team
  
 The project will work in agile environment where every team members will participate based on their chosen tasks. The chosen tasks is not based on their strongest and most comfortable areas, but it is based on the person willingly to participate in the area. Our group want to improve our skills and knowledge based on the area that we chose. Below is a list of team members and their chosen task.
