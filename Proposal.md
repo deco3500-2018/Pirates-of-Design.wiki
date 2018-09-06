@@ -295,7 +295,7 @@ Elliott, T. (n.d.). Tim Elliott on his father - untangling love from hate. [imag
 Louis,C. & Yiwei,G. 
 Healthcare in Rural Areas
 Louis,C. & Yiwei,G. (2018) Healthcare in Rural Areas
-https://padlet-uploads.storage.googleapis.com/302648022/b55b725b3811faee9a98182919ebcbb1/W01P15DomainResearch.pdf[Accessed 4 September. 2018]
+https://padlet-uploads.storage.googleapis.com/302648022/b55b725b3811faee9a98182919ebcbb1/W01P15DomainResearch.pdf [Accessed 4 September. 2018]
 
 
 
