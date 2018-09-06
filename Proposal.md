@@ -56,6 +56,9 @@ Tim is in his late 50s and he has been a leader for the rural health care commun
 * Allow and encourage people to contribute and volunteer
 * Allow people to share their contribution experience
 * Create persuasive interfaces as the platform for this project
+* Represent social and mobile factor on the platform
+
+Below is the illustrated main flow that our team want to achieve in order to complete the listed goals above:
 
 ![](https://github.com/deco3500-2018/Pirates-of-Design/blob/master/proposal/product-flow.jpg)
 
