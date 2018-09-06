@@ -256,4 +256,34 @@ Since we working in an agile environment for the project, we can create a task l
 * The project might not be very efficient as we thought but it is the first big step to help solving the health issues in rural areas.
 * The project is reliable as it will provide various help according to the needs of the people in rural areas.
 
+# Appendices
+
+EDWARDS, C.
+American Journal of Agricultural Economics
+(Edwards, n.d.)
+Edwards, C. (n.d.). American Journal of Agricultural Economics. [online] 58(5),pp.914-921. Available at: https://academic.oup.com/ajae [Accessed 3 Sep. 2018].
+ 
+JANES, R.
+New Zealand rural primary health care workforce in 2005
+Janes, R. (2008). New Zealand rural primary health care workforce in 2005. [online] onlinelibrary-wiley. Available at: https://onlinelibrary-wiley-com.ezproxy.library.uq.edu.au/doi/full/10.1111/j.1440-1584.2007.00949.x [Accessed 4 Sep. 2018].
+ 
+PAPAL, A.
+Providing health care in rural and remote areas: lessons from the international space station
+(Papal, 2015)
+Papal, A. (2015). Providing health care in rural and remote areas: lessons from the international space station. [online] who.int. Available at: http://www.who.int/bulletin/volumes/94/1/15-162628.pdf [Accessed 4 Sep. 2018].
+ 
+FOGG, B.
+A Behavior Model for Persuasive Design.
+(Fogg, 2009)
+Fogg, B. (2009). A Behavior Model for Persuasive Design.. [online] mebook.se. Available at: https://www.mebook.se/images/page_file/38/Fogg%20Behavior%20Model.pdf [Accessed 5 Sep. 2018].
+ 
+ 
+MYBLUE - BLUE CROSS BLUE SHIELD OF MASSACHUSETTS
+(MyBlue - Blue Cross Blue Shield of Massachusetts, 2018)
+MyBlue - Blue Cross Blue Shield of Massachusetts. (2018). [image] Available at: https://myblue.bluecrossma.com/sites/g/files/csphws636/files/inline-images/Doctor%20Image%20Desktop.png [Accessed 4 Sep. 2018].
+ 
+ELLIOTT, T.
+Tim Elliott on his father - untangling love from hate
+(Elliott, n.d.)
+Elliott, T. (n.d.). Tim Elliott on his father - untangling love from hate. [image] Available at: http://www.abc.net.au/reslib/201605/r1570353_23635910.jpg [Accessed 4 Sep. 2018].
 
