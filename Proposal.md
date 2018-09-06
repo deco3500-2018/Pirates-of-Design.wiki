@@ -1,7 +1,4 @@
-Welcome to the Pirates-of-Design wiki!
-
-Project Description
- 
-Motivation Change for Health in Urban and Rural Areas is the domain Pirates of Design have chosen to explore. During the project, we will explore and address the problems that we are yet to identify and try to create a solution for it.
- 
-We are highly considering developing a website or a mobile application to address the problems we will further identify.
+# Introduction
+As mentioned in the W01P15 Domain Research, everyone is supposed to have the same right to receive the healthcare according to the United Nations Universal Declaration of Human Rights. Based on the paper by Buzza that talked about barriers in rural healthcare (Buzza, 2011), veterans in rural areas have lower health-related quality in life compared to the urban veterans. Our team believes that rural areas should have the same quality as urban people have in terms of the healthcare.
+# Domain Space
+The causes that establish this issue are likely to be a multi-factorial cause such as traveling distance, lack of quality healthcare, limited services, rural culture, and others. One solution cannot be effective to solve all the issues. Traveling distance factor was found as the strongest cause of the general health care issue in rural areas. There are several technologies that already exist and apply to support the health care in rural areas, for example, telemedicine, it remotely provides health care which has solved the traveling distance problem. However, some of the technologies are not adequate enough to be applied due to limited technology resources in rural areas. Moreover, to apply such system, it requires an abundance amount of prerequisites (Papali, 2016) such as the human resource for task-shifting, costs for proper training and cooperation between all levels of the health system. In consideration of the factor that there is no single solution that could solve all the problems regarding the healthcare in rural areas, our team will try to solve the limitation of the connectivity between people in rural areas and doctors in urban areas.
