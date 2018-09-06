@@ -19,8 +19,8 @@ As our domain is healthcare for rural communities, it is connected with the doma
 * Ineffective existing technology system that is supposed to improve health care in rural areas because of limitations. The limitations include the limited technology resource and insufficient cost of the human resource. (Papali, 2016)
 * Scaled up and collaborative approach might improve the quality of health care in rural and remote areas. (Papali, 2016)
 * Travel distance was found to be the main cause of the overall problem of health care in rural areas issues. Rural veteran tends to travel further than an urban veteran to have the same quality of healthcare. (Buzza, 2011)
-* Action is needed to increase the number of medical teams to choose rural careers.
-* Exposure to rural training and living is not delineated over the community and has been decreasing throughout the year because of the trend to have a good lifestyle in urban areas.
+* Action is needed to increase the number of medical teams to choose rural careers. (Edwards, 1976)
+* Exposure to rural training and living is not delineated over the community and has been decreasing throughout the year because of the trend to have a good lifestyle in urban areas. (Edwards, 1976)
 
 From the healthcare insights that are based on several papers gathered, our team has decided to generate a platform where it could create one community as the main platform where doctors or other medical community could meet and acted as a platform to expose to the opportunity in contributing to work in healthcare, specifically in rural areas. In short, our group will create a healthcare network platform, especially for rural areas. Our aim is to bring two ends of the users together, the users being urban doctors/medical team and the other user is the healthcare community in rural areas. Our platform will expose the urban community to any possibilities to contribute to improving the quality of health care in rural areas. The platform will also support social interaction where people could share their experience of their contribution to the community. This includes various medical treatments, rare illness symptoms, eating habits, nutrition consumption and such.
 
@@ -203,3 +203,57 @@ The project will work in an agile environment where every team members will part
 * Program: Bachelor of Information Technology
 * Interest: Graphic Design, Front-end & Back-end Web Developer
 * Aspirations & Goals: To be able to improve my skills and gain new knowledge from team members.
+
+## Communication
+
+GitHub : 
+https://github.com/deco3500-2018/Pirates-of-Design 
+
+For the project progress for the semester, we will upload the various materials to Google Drive and Github, however, both of the storage is not able to present the same materials, for instance, Google Drive to allow us to collaboration on the project as file sharing for documentation. We also will use Github as prototype version control to collate our work.
+
+Social Platform
+The team will use Facebook Messenger as the primary mode of communication mode for all issues and all team members are expected to respond the messages. If there are any urgent issues, a team member may be contacted through the phone.
+
+Work Allocation
+Since we working in an agile environment for the project, we can create a task list in Github project management as a platform to keep track of progress. During every meeting is discussed, team members will update the task that needs to be accomplished. Update the task in Github project management allow for team members tracking the progress and visibility of everyone in which task. This will help team members to avoid working in the same task.
+
+# SCORE Analysis
+
+## Strengths within the team:
+* Team members participated in various Hackathon
+* Team members determined to give it our best in every input
+* We have specific skill sets, but willingly to go out from our comfort zone and learn new knowledges from each other.
+* We are patient while we discussing and understanding each other’s proposed idea in different slangs as we are from different countries.
+* We started our assessment in early stages to make sure everything is in place and have time to make improvement.
+
+## Strengths around the project scope:
+* Access to the previous team domain research has helped our team to have additional background information to the topic itself. The domain research from previous group is the W01P15 domain research.
+* Access to the health service centre at University of Queensland. The research is about to improve the efficiency and effectiveness of health service delivery. By having this advantages, our team hope to have more insights as we discover the project throughout the sprints.
+
+## Challenges within the team:
+* The ineffective communication issue where we mostly communicate with facebook messenger instead of face-to-face communication. To solve this, our team has come up with a communication agreement in the team contract.
+* Due to different timetable schedules between the team, we only have limited time options to have meetings. To solve this, our team will plan the schedule ahead 3 days before the event take place.
+
+## Challenges around the project:
+* The knowledge based on the struggle of the rural healthcare is limited to the resource found in the internet. Our team would try to contact external researchers that have the same field in the healthcare system.
+* Our team members are all from technology background and we have limited knowledge regarding the health issues. Our team would try to ask our connection if they have deep knowledge about the health environment. We would try to gain insights by asking them questions regarding the health issues in rural areas.
+
+## Options:
+
+### Opportunities
+* To be able to improve the people’s lifestyles, especially health, in rural areas
+* To increase the awareness of hardship of people in rural areas among the society
+
+### Risks
+* The project concept might not be able to convey to the rural areas as they may not have the technologies to receive it.
+
+## Responses:
+* People might encourage the project to be implemented as it can help solving the health problems in rural areas and make the world a better place.
+* People might not care for the project as it is not their area of problems
+* People might oppose the development of the project as the health issues in rural areas might affect their comfort zones
+
+## Effectiveness:
+* The project might not be very efficient as we thought but it is the first big step to help solving the health issues in rural areas.
+* The project is reliable as it will provide various help according to the needs of the people in rural areas.
+
+
