@@ -228,7 +228,7 @@ Since we working in an agile environment for the project, we can create a task l
 * Team members participated in various Hackathon
 * Team members determined to give it our best in every input
 * We have specific skill sets, but willingly to go out from our comfort zone and learn new knowledges from each other.
-* We are patient while we discussing and understanding each other’s proposed idea in different slangs as we are from different countries.
+* We are patient when discussing and understanding each other’s proposed idea in different slangs as we are from different countries.
 * We started our assessment in early stages to make sure everything is in place and have time to make improvement.
 
 ## Strengths around the project scope:
@@ -241,12 +241,12 @@ Since we working in an agile environment for the project, we can create a task l
 
 ## Challenges around the project:
 * The knowledge based on the struggle of the rural healthcare is limited to the resource found in the internet. Our team would try to contact external researchers that have the same field in the healthcare system.
-* Our team members are all from technology background and we have limited knowledge regarding the health issues. Our team would try to ask our connection if they have deep knowledge about the health environment. We would try to gain insights by asking them questions regarding the health issues in rural areas.
+* Our team members are all from technology background and we have limited knowledge regarding the health issues. Our team will try to ask our connections if they have deep knowledge about the health environment. We would try to gain insights by asking them questions regarding the health issues in rural areas.
 
 ## Options:
 
 ### Opportunities
-* To be able to improve the people’s lifestyles, especially health, in rural areas
+* To be able to improve the people’s lifestyles, especially health in rural areas
 * To increase the awareness of hardship of people in rural areas among the society
 
 ### Risks
@@ -287,8 +287,15 @@ MYBLUE - BLUE CROSS BLUE SHIELD OF MASSACHUSETTS
 (MyBlue - Blue Cross Blue Shield of Massachusetts, 2018)
 MyBlue - Blue Cross Blue Shield of Massachusetts. (2018). [image] Available at: https://myblue.bluecrossma.com/sites/g/files/csphws636/files/inline-images/Doctor%20Image%20Desktop.png [Accessed 4 Sep. 2018].
  
-ELLIOTT, T.
+
 Tim Elliott on his father - untangling love from hate
 (Elliott, n.d.)
 Elliott, T. (n.d.). Tim Elliott on his father - untangling love from hate. [image] Available at: http://www.abc.net.au/reslib/201605/r1570353_23635910.jpg [Accessed 4 Sep. 2018].
+
+Louis,C. & Yiwei,G. 
+Healthcare in Rural Areas
+Louis,C. & Yiwei,G. (2018) Healthcare in Rural Areas
+https://padlet-uploads.storage.googleapis.com/302648022/b55b725b3811faee9a98182919ebcbb1/W01P15DomainResearch.pdf[Accessed 4 September. 2018]
+
+
 
