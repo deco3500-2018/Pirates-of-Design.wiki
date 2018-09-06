@@ -42,16 +42,29 @@ There are two target audience for this application, medical people and existing 
 
 ## Design Personas
 ![](https://github.com/deco3500-2018/Pirates-of-Design/blob/master/proposal/persona.jpg)
-1. Persona 1
+1. Persona 1<br/>
 Max is in his late 40s. He is a senior doctor who works in the hospital near his home in Brisbane. He acted as a general surgeon in the hospital. He has been working in the hospital since his 30s. He wants to have a new experience, help people and he is willing to let his new income be less than the normal income.
-Goals: Help people that have difficulties in gaining the same care
-Frustrations: Do not have any connections that could connect him to the goals
+<br/>Goals: Help people that have difficulties in gaining the same care
+<br/>Frustrations: Do not have any connections that could connect him to the goals
  
-2. Persona 2
+2. Persona 2<br/>
 Tim is in his late 50s and he has been a leader for the rural health care community. He has managed the rural areas needs to have the same quality of care. 
-Goals: Have the same rights and quality for rural areas community in term of healthcare
-Frustrations: Does not have any bigger media that could expose the rural opportunities to the world.
+<br/>Goals: Have the same rights and quality for rural areas community in term of healthcare
+<br/>Frustrations: Does not have any bigger media that could expose the rural opportunities to the world.
 
+## Social/Mobile Theory
+The context of social and mobile computing is that the platform will interconnect users on the move and have interaction based on the location.
+
+### Technology
+The possible technology our team could apply to the project is persuasive technology where it aims to change people attitude or behavior through social influence. Our team find that motivation and trigger aspect from persuasive technology is very important to increase user engagement in the platform. This is based on our research of persuasive technology behavior model (Fogg, 2009). Three part from the motivation aspect including sensation, anticipation, and belonging are affecting the outcome of the desired behavior from the project’s goals. More research would be needed to get the best marketing content for our platform to support the motivation aspect in the persuasive technology. Other aspect from persuasive technology is the ability. The ability of our platform will also relies on the power of simplicity which mentioned in the paper as the main power from persuasive experience. This includes individual’s money, time, effort, social deviance, brain cycles, etc. The last aspect of persuasive technology based on the research paper (Fogg, 2009), our team also found that a trigger is a vital aspect  to the product where it would trigger the motivation behavior the individual has. Since our platform activeness relies on both parties/communities engagement to the platform, different triggers would be needed for different situation from individuals/target users of our platforms.
+
+> How do they fit - in terms of social engagement and location specificity?
+
+Below is a list of theory that will guide us to achieve the optimal outcome of the project: 
+
+* Semantic & Social Relationships: Social software aims to coordinate, collaborate, and communicate through a software/display. The system outcome of this platform will combine two parties that were mentioned above in the target audience sections. Both of them are expected to have an active engagement to the platform where both parties could participate in supporting the quality of the rural healthcare. By participating, the platform will build relationships between both parties that is based by our main goal. Being part of the platform, individual could see other needs and also the emotional effect by volunteering in rural community. The content that is in the platform are created by both parties combining their needs. The content could be divided into each medical topic based. Specific topics would be picked later after our team has done research into more narrowed areas in both medical areas and rural areas.   
+ 
+* Location based: The mobile software is the technology that travel with individuals. The platform also will support the location awareness where people could share their positive contribution experience in certain rural healthcare. For example, an individual could post their day-to-day life experience in contributing of dental services in Birdsville. By having this location awareness, people could discover new things just like our team discover Birdsville existence. Our team see the location issue as a very important issue because people are not exposed in the internet to the rural information intensively and specifically about the healthcare. The platform space is healthcare which is based on our domain space. Thus, the content inside the platform would be the places of the healthcare space, such as Birdsville Healthcare.
 
 # Plan of Work
 `<table style="text-align:center">
