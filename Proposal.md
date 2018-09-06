@@ -27,7 +27,18 @@ From the healthcare insights that are based on several papers gathered, our team
 
 There are several healthcare network applications that already exist and bring together the doctors inside the community. The most popular platforms used are Sermo (http://www.sermo.com/) and DailyRounds (https://www.dailyrounds.org/). Sermo is one of the global platforms and it already brings over 800,000 users where verified physicians around the world are connected. Dailyrounds also acts as the international community that provides a chat platform and a place to share experience, medical cases, etc. However, most of the platforms that are existed have goals to improve the knowledge of each registered individual in the community. For example, dailyrounds is a platform to share any new guidelines or journal that worldwide doctors found throughout the year. Our platform is different. It is because our team will create a platform that is focused on connecting urban medical communities (doctors, nurses, etc) with the rural health care community. The platform facilitates people by minimizing the gap of connectivity between urban medical communities and healthcare communities. There is an existing platform that provides a chance for rural healthcare career but there is not yet an independent platform that brings both communities together and contributes helping the rural health care issues.
 
+## The project aims to:
 
+* Be the intermediate of rural and urban medical community
+* Increase the quality of rural healthcare
+* Improve the support system of rural healthcare
+* Allow and encourage people to contribute and volunteer
+* Allow people to share their contribution experience
+* Create persuasive interfaces as the platform for this project
+
+## Target User/Audience
+
+There are two target audience for this application, medical people and existing rural healthcare community. The sole reason we targeted these two audiences is because we concerned that the civilian in rural area might not have enough knowledge to access the platform. The existing rural healthcare community will act as the party that might need the help of the external resources from the urban medical people. The medical people will act as the side that might willingly search for the opportunity to help the issue that is posted from the existing rural healthcare community. Normally most of the doctors in rural areas are on rotation as volunteries and lives there for a short period such as three months, but due to this, they might not have the latest updates of medical reports. Our proposed platform will help solving this issue as well. As the target users is diverse all over the world, this implies that the project is not limited to only one geographical audience. To be more efficient, the platform could indicate to specific geographic user case but it would need more research that would be conducted as plan. The plan is described in the Plan of Work section. Although there are papers that mention the high possibilities to have trainee doctors to participate in rural areas, our team has decided to expose the possibilities to any age group of healthcare medical community. This decision is based on the fact that our group wants to improve the healthcare generally, not only based on quantitative, but also the quality. Having the opportunity to have senior doctors to contribute in helping the healthcare will also increase the quality of the rural healthcare.
 
 # Plan of Work
 `<table style="text-align:center">
