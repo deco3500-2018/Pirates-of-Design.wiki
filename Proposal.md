@@ -193,7 +193,7 @@ The project will work in an agile environment where every team members will part
 * Email: keynekassapa13@gmail.com
 * Program: Bachelor of Information Technology
 * Interest: Full Stack Development, Graphic Design
-* Aspiration & Goals: To be able to understand unfamiliar new are and explore it deeply by contributing to research and the project development.
+* Aspiration & Goals: To be able to understand unfamiliar new are and explore it deeply by contributing to research and the project development. I also want to improve on how to effectively bring the team to get the best outcome by having a good management process throughout the project. My hope is that our team is able to generate the best outcome from our optimal efforts for this project.
 2. Immanuel Lucky Ndilowe - 44241469
 * Email: immanuelndilowe@gmail.com
 * Program: Bachelor of Information Technology
@@ -248,18 +248,20 @@ Since we working in an agile environment for the project, we can create a task l
 
 ### Opportunities
 * To be able to improve the people’s lifestyles, especially health in rural areas
-* To increase the awareness of hardship of people in rural areas among the society
+* Lot of possibilities to increase the awareness of hardship of people in rural areas among the society
+* There is not yet the technology that represents our goal, the idea could be the first idea introduced.
 
 ### Risks
 * The project concept might not be able to convey to the rural areas as they may not have the technologies to receive it.
+* Each geographic location has a different issue of rural health care, thus our solution may not effective to be applied in certain areas
 
 ## Responses:
-* People might encourage the project to be implemented as it can help solving the health problems in rural areas and make the world a better place.
+* People might encourage the project to be implemented as it can help in solving the health problems in rural areas and make the world a better place.
 * People might not care for the project as it is not their area of problems
 * People might oppose the development of the project as the health issues in rural areas might affect their comfort zones
 
 ## Effectiveness:
-* The project might not be very efficient as we thought but it is the first big step to help solving the health issues in rural areas.
+* The project might not be very efficient as we thought but it is the first big step to help to solve the health issues in rural areas.
 * The project is reliable as it will provide various help according to the needs of the people in rural areas.
 
 # Appendices
