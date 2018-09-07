@@ -258,12 +258,12 @@ Since we working in an agile environment for the project, we can create a task l
 ## Responses:
 * People might encourage the project to be implemented as it can help in solving the health problems in rural areas and make the world a better place.
 * People might not care for the project as it is not their area of problems
-* People might get bored with the platform after a while of using it
+* People might get bored with the platform after a while of using it. If there is no significant update that could make the user’s addicted to the platform, the user might leave the platform as soon as they find its not useful.
 * People might oppose the development of the project as the health issues in rural areas might affect their comfort zones
 
 ## Effectiveness:
 * The project might not be very efficient as we thought but it is the first big step to help to solve the health issues in rural areas. The effectiveness relies upon many aspects including the geographic, money, awareness, motivation, etc. These main aspects that the project will apply will be considered by our team in a future stage of development or prototyping.
-* The project is reliable as it will provide various help according to the needs of the people in rural areas.
+* The project is reliable as it will provide various help according to the needs of the people in rural areas. Both ends need each other, thus, the platform would be the perfect intermediate for people to do the activity from.
 
 # Appendices
 
