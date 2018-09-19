@@ -15,3 +15,13 @@
 * Make rough sketch for low fidelity
 * Complete the questions for interview method
 * Interview several persons based on the questions
+
+## 15/09
+
+* Create mood board of our application
+
+## 17/09
+* Split tasks for the application sketch
+* Gather insights of the existing questionnaires result
+* Research for a more narrow subject of the project
+* Feedback of the mood board
