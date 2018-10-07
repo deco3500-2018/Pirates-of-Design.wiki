@@ -1,6 +1,6 @@
 # Introduction
 
-As mentioned in the W01P15 Domain Research, everyone is supposed to have the same right to receive healthcare according to the United Nations Universal Declaration of Human Rights. There are various causes that could affect the healthcare quality. Some of them are traveling distance, rural culture, lack of health accommodation and limited resources where they lead to the poor quality of health care in rural or remote areas. Our team believes that rural areas should have the same quality as urban people have in terms of the healthcare. In this project, our team will identify the domain space profoundly by conducting research and doing the design process with an outcome of the interactive prototype by the end of this journey.
+As mentioned in the W01P15 Domain Research, everyone is supposed to have the same right to receive healthcare according to the United Nations Universal Declaration of Human Rights. There are various causes that could affect the healthcare quality. Some of them are traveling distance, rural culture, lack of health accommodation and limited resources where they lead to the poor quality of health care in rural or remote areas. Our team believes that rural areas should have the same quality as urban people have in terms of the healthcare. In this project, our team will identify the domain space profoundly by conducting research and doing the design process with an outcome of the interactive prototype by the end of project.
 
 # Domain Space
 
