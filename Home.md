@@ -1,13 +1,15 @@
-# Welcome to the Pirates-of-Design wiki!
+# Conference poster & Promotional Material:
 
-## Conference Paper
+# Prototype
 
-## How to Deploy
+# Project Summary
 
-## Project Summary
+## Social and Mobile technology
 
-## Process
+## Theoretical Concept
 
-## Team Members Contribution
+# Process
 
-## References
+# Team Members Contribution
+
+# References
