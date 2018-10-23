@@ -1,4 +1,4 @@
-* Home
+* [Home](https://github.com/deco3500-2018/Pirates-of-Design/wiki)
 * [1. Concept Proposal](https://github.com/deco3500-2018/Pirates-of-Design/wiki/1.-Concept-Proposal)
 * [2. Research for Healthcare](https://github.com/deco3500-2018/Pirates-of-Design/wiki/2.-Research-for-Healthcare)
 * [2. Research for Easy Referral](https://github.com/deco3500-2018/Pirates-of-Design/wiki/3.-Research-for-Easy-Referral)
