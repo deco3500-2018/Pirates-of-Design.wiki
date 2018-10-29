@@ -64,6 +64,8 @@ Attend all meetings outside the contact session. Meet with UQ Centre Health for 
 
 ### Immanuel Lucky Ndilowe - 44241469
 
+Do user testing. Collaborate on documentation. Shooting for promotional video. Collaborate on prototype development. Interview users using Skype and email. Do presentation. Attend all meeting outside contact session.
+
 ### Fong Yng Dong - 45196520
 
 Attend all meetings outside contact session except during mid-semester break. Collaborate on low fidelity prototype. Collaborate on second user testing's interview questions. Print and collect jobs on poster. Collaborate on all documentations.
