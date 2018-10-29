@@ -66,7 +66,7 @@ Attend all meetings outside the contact session. Meet with UQ Centre Health for 
 
 ### Fong Yng Dong - 45196520
 
-Attend all meetings outside contact session except during mid-semester break. Collaborate on low fidelity prototype. Collaborate on all documentations.
+Attend all meetings outside contact session except during mid-semester break. Collaborate on low fidelity prototype. Collaborate on second usert testing's interview questions. Collaborate on all documentations.
 
 ### Wei Shan Liew - 44661665 
 
