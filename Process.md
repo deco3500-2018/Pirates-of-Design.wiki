@@ -30,6 +30,7 @@ Each process detail information could be accessed in the links below.
   - Hi Fi for GP
   - Hi Fi for Physician
   - Hi Fi for Patient
+  - Scenarios
 * [6. User Testing 1](https://github.com/deco3500-2018/Pirates-of-Design/wiki/6.-User-Testing-1)
   - Interviews
   - Research
@@ -37,7 +38,22 @@ Each process detail information could be accessed in the links below.
 
 ## Sprint 3 (stand up meeting 2 - end)
 * [7. High Fidelity Coded Prototype](https://github.com/deco3500-2018/Pirates-of-Design/wiki/7.-High-Fidelity-Coded-Interactive-Prototype)
+  - Technology
+  - Interface for GP
+  - Interface for Physician
+  - APIs for features
+  - Scenarios
 * [8. User Testing 2 Final Testing
 ](https://github.com/deco3500-2018/Pirates-of-Design/wiki/8.-User-Testing-2-Final-Testing)
+  - Interviews
+  - Observation
+  - Final Design Decisions
 * [9. Final Iteration](https://github.com/deco3500-2018/Pirates-of-Design/wiki/9.-Final-Iteration)
+  - Research
+  - Minor Update
 * [10. Design Process & Reflection](https://github.com/deco3500-2018/Pirates-of-Design/wiki/10.-Design-Process-&-Reflection)
+  - Design Process Recap
+  - Exhibition critics
+  - Future improvement
+  - Project Reflection
+  - Team Reflection
