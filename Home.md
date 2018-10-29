@@ -47,6 +47,12 @@ As we have done our research more deeply, we've found insight regarding the refe
 
 ## Social and Mobile technology
 
+The context of social and mobile computing is that the platform will interconnect users on the move and have interaction based on the location. 
+
+* Semantic & Social Relationships: Social software aims to coordinate, collaborate, and communicate through a software/display. The system outcome of this platform will combine three parties that were mentioned above in the target audience sections. Three of them are expected to have an active engagement to the platform where all parties could participate in supporting the creating an appointment based on the referral. By participating, the platform will build relationships between all parties that is based on our main goal. One other important relation is to keep GP and Physician communicate if there is an issue regarding a referral. This communication feature is achieved by providing a platform for both parties to chat. The content that is in the platform is created by both parties combining the patient need.
+
+* Location-based: The mobile software is the technology that travels with individuals. The platform also will support the location awareness where GP could search for the nearest physician from the designated address. For example, an individual live somewhere near Birdsville. Thus, by having this location awareness, GP could recommend patient to have physician near birdsville by searching the physician in this platform. Our team sees the location issue as a very important issue because travel distance become one of the vital barrier issues in rural healthcare. By having this feature, the distance that a patient need to travel is reduced. 
+
 ## Theoretical Concept
 
 # Process
@@ -56,7 +62,7 @@ The process of our progress is divided by 3 sprints.
 * Sprint 2 (stand up meeting 1 - stand up meeting 2)
 * Sprint 3 (stand up meeting 2 - end)
 
-The details could be looked at [this page](https://github.com/deco3500-2018/Pirates-of-Design/wiki/Process)
+> The details could be accessed at [this page](https://github.com/deco3500-2018/Pirates-of-Design/wiki/Process)
 
 # Team Members Contribution
 
