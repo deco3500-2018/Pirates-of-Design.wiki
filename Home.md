@@ -1,4 +1,4 @@
-# Conference poster & Promotional Material:
+# Conference poster & Promotional Material
 
 # Prototype
 
