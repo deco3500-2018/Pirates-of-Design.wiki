@@ -14,20 +14,29 @@ In this page, we will discuss on every page of our prototypes (Website Interacti
 ## Create Referral
 Link: http://easyreferral.herokuapp.com/gp/referral
 
+Creating referral is our project main task flow where GP is able to create the referral based on the patient condition. This referral is made when GP is doing consultation with the patient. GP could access the above link and create referral from the website. The website could be accessed by GP only.
+
 ### Step 1
+Step one from creating referral is to set range of dates that the patient comfortable with. GP only has to select on the tables and a pop up window will show up that asking for events name, description, start date, and end date. After GP fill the form, GP could click on add events that is located in the pop up window.
 
 ### Step 2
+After GP click the add events button, it will redirect the user to the next step which is to choose nearest physician. The system will load the nearest physician and GP just have to choose on the physician. After clicking on the physician card, the interface will show chosen physician on the right side of the container. GP choosing physician is based on his/her preference and also patient preference of cost, location, etc. After both GP and patient are agreeing with the chosen physician, the website will redirect the user to the step 3.
 
 ### Step 3
+The last step is to fill the form for patient information and referral detail such as name and description. At this stage, our website still not provide the patient ID. Thus, GP has to register every patient by filling their name, address, phone number, and DOB. GP also has to fill the referral title, description and urgency level. If all the required information filled, the website should be successfully registered the referral and patient.
 
 ## History
 Link: http://easyreferral.herokuapp.com/gp/history
 
-### Referral Deatil
+After registering a referral, GP could see the referral list in this page. The information that displayed in the page should be the same with the referral that is registered with the process above. In this page, GP is offered two option which is the latest referral section and all listed referrals. Latest referral section is a fast way for GP to choose the latest referral built. All listed referrals will redirect the user to another page.
+
+### Referral Detail
 
 Link: http://easyreferral.herokuapp.com/gp/referral/5bcc1ae49a9cbe0015339c49
 
 Link layout: easyreferral.herokuapp.com/gp/referral/[:ref-id]
+
+ 
 
 ### Chat
 
