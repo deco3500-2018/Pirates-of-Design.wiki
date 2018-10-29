@@ -11,3 +11,8 @@ The website is illustrated below. It contains the project brief description and 
 ![](https://i.imgur.com/nshWeyx.jpg)
 
 # Video
+
+The video could be accessed in the following link:
+[Youtube Video](https://www.youtube.com/watch?v=3UkhrcoYboA)
+
+The transcript for the video:
