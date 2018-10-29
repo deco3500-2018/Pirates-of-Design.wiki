@@ -22,6 +22,28 @@ Patient Digital Prototype could be found in [this website link](https://marvelap
 
 # Project Summary
 
+There are several cases here in Queensland with the fact that patient are left waiting to see a specialist for months. One of the cases is how Danielle Nicholas waited for eight months to be told that she had cancer. This news is from Brisbane Times by Lucy Stone on June 2018 which means the news is recent and not yet solved. Referrals are very important to be noticed especially in the remote areas where people had difficulty to conduct consultation with the specialist. They have to travel in certain distant and make an appointment for consultation. There are many reasons that cause this results, and one of the many is the fact that the referral system is still unstructured and unorganized. This issue has concerned our team, thus, we chose this issue as our domain problem.
+
+As we have done our research more deeply, we've found insight regarding the referral system that Queensland has at the moment. The detailed research could be found in this design process link, [Research for Easy Referral](https://github.com/deco3500-2018/Pirates-of-Design/wiki/3.-Research-for-Easy-Referral). After all the user testing and research from different literatures and published documents, we have conclude our project features as follows:
+
+1. GP
+   * **Create referral.** Creating referral is divided into 3 steps, which are to choose range of dates based on the patient preference, choose the nearest physician based on both GP and patient preference, and create referral detail based on patient information and patient illness at the moment.
+   * **Choose nearest physicians.** Choosing nearest physician could be adjusted based on the patient preference of address.
+   * **See Referral History.** Seeing all referral and patient history that the GP has made. GP also could see the status of the referral.
+   * **Chat with physician.** By having a platform to communicate, GP could address the problem with the assigned physician easier. It's also more straightforward and a smooth process to keep track on any communication history. Each referral has its own chat platform.
+
+2. Physician
+   * **Approve referral.** By approving referral, it means that the physician is agreeing to the following date that GP and patient choose earlier. Approving referral also makes certainty for patient regarding having the consultation with the physician. 
+   * **Set schedule.** By setting schedule, when GP create the referral, the system will know whether or not the physician is available at the range of dates. However, the system won't put the detail. The website only will display the available physicians.
+   * **See detailed referral.** Referral detail page is very important for physician in order to know the referral description and the patient history. 
+   * **Chat with GP.** By having a platform to communicate, Physician could address the problem with the assigned GP easier. It's also more straightforward and a smooth process to keep track on any communication history. Each referral has its own chat platform.
+
+3. Patient
+   * **Have an appointment from referral.** By having an appointment with the referral, the date and time is set where it guarantee the appointment schedule for patient.
+   * **See referral detail and updates.** By having updates, patient are informed if any changes with the referral is made. 
+   * **Change appointment datetime.** By having a feature to change appointment datetime, patient could be more flexible on making free time in order to see the physician.
+   * **Get notified when time is near.** Having notification on reminding the event will be helpful for patient and decrease the possibility of late appointment.
+
 ## Social and Mobile technology
 
 ## Theoretical Concept
