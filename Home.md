@@ -1,3 +1,5 @@
+This document shows how our original idea has been changed from the beginning until date. After several discussions, we have finalized our idea which still related to healthcare but completely distinct from our initial idea that is proposed from the proposal. Please see our process section for full documentation that contains our researches relate to this issue. The concluded idea is to build a platform for doctors to reference their patients to specialist easily without paperworks and a corresponding platform for the patients to check their referenced specialists and make changes regarding the meeting with specialists.
+
 # Conference poster & Promotional Material
 
 The exhibition was conducted at 24th October 2018, from 5.30PM - 7.30PM. EasyReferral booth has 4 promotional material, which are:
@@ -6,7 +8,7 @@ The exhibition was conducted at 24th October 2018, from 5.30PM - 7.30PM. EasyRef
 * [Video](https://www.youtube.com/watch?v=3UkhrcoYboA)
 * [Brochure]()
 
-The details of our promotional material is in [this page](https://github.com/deco3500-2018/Pirates-of-Design/wiki/Conference-poster-&-Promotional-Material)
+> The details of our promotional material is in [this page](https://github.com/deco3500-2018/Pirates-of-Design/wiki/Conference-poster-&-Promotional-Material)
 
 # Prototype
 
