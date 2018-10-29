@@ -36,13 +36,15 @@ Link: http://easyreferral.herokuapp.com/gp/referral/5bcc1ae49a9cbe0015339c49
 
 Link layout: easyreferral.herokuapp.com/gp/referral/[:ref-id]
 
- 
+The referral details contain all details from patient, GP, physician sides that relate to the referral. It also includes the referral title, urgency level, and its description. From this detail, GP could see which patient and physician does the referral linked to. Moreover, from the detail page, GP could see button that will redirect them to the chat page that is based on this referral. 
 
 ### Chat
 
 Link: https://easyreferral.herokuapp.com/chat/5bcc1ae49a9cbe0015339c49
 
 Link layout: easyreferral.herokuapp.com/chat/[:ref-id]
+
+The chat page in this system is divided by referral id. Therefore, each referral has its own chat forum. This decision is made because our group want to make sure GP and Physician could see their chat record easier. The chat page is live and could be used by now in this interactive prototype.
 
 ### All listed referrals
 Link: http://easyreferral.herokuapp.com/gp/history-all
