@@ -79,5 +79,5 @@ Do user testing. Collaborate on documentation. Shooting for promotional video. C
 Attend all meetings outside contact session except during mid-semester break. Collaborate on low fidelity prototype. Collaborate on second user testing's interview questions. Print and collect jobs on poster. Collaborate on all documentations.
 
 ### Wei Shan Liew - 44661665 
-
+Attend all meetings outside contact. Collaborate on low and high fidelity prototype. Collaborate on documnetation. Decoration on the showcase.
 # References
