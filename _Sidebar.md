@@ -1,5 +1,8 @@
 * [Home](https://github.com/deco3500-2018/Pirates-of-Design/wiki)
   * [Conference Material](https://github.com/deco3500-2018/Pirates-of-Design/wiki/Conference-poster-&-Promotional-Material)
+  * [Final Prototype](https://github.com/deco3500-2018/Pirates-of-Design/wiki/Final-Prototype)
+  * [Project Summary](https://github.com/deco3500-2018/Pirates-of-Design/wiki/Project-Summary)
+  * [Process](https://github.com/deco3500-2018/Pirates-of-Design/wiki/Process)
 ## Sprint 1
 * [1. Concept Proposal](https://github.com/deco3500-2018/Pirates-of-Design/wiki/1.-Concept-Proposal)
 * [2. Research for Healthcare](https://github.com/deco3500-2018/Pirates-of-Design/wiki/2.-Research-for-Healthcare)
