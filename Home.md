@@ -60,7 +60,7 @@ The details could be looked at [this page](https://github.com/deco3500-2018/Pira
 
 ### Keyne Oei - 45114551
 
-Attend all meetings outside the contact session. Meet with UQ Centre Health for research. Do research based on literatures and published documents. Made design guidelines. Collaborate on deciding task flow. Collaborate on low fidelity prototype. Make full high fidelity prototype. Make all interactive prototype interfaces including its APIs. Make the brochure and poster. Shooting and editing the promotional video. Make full informative website. Collaborate on final documentation.
+Attend all meetings outside the contact session. Meet with UQ Centre Health for research. Do research based on literatures and published documents. Make design guidelines. Collaborate on deciding task flow. Collaborate on low fidelity prototype. Make full high fidelity prototype. Make all interactive prototype interfaces including its APIs. Make the brochure and poster. Shooting and editing the promotional video. Make full informative website. Collaborate on final documentation.
 
 ### Immanuel Lucky Ndilowe - 44241469
 
