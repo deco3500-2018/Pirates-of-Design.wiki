@@ -2,6 +2,8 @@ Our design process is separated into 3 sprints. Sprint 1 and 2 are ended with st
 
 ![](https://i.imgur.com/GWDVPlh.png)
 
+Each of the detail process could be accessed in the links below.
+
 ## Sprint 1 (start - stand up meeting 1)
 * [1. Concept Proposal](https://github.com/deco3500-2018/Pirates-of-Design/wiki/1.-Concept-Proposal)
 * [2. Research for Healthcare](https://github.com/deco3500-2018/Pirates-of-Design/wiki/2.-Research-for-Healthcare)
