@@ -23,27 +23,27 @@ Our prototype is divided into 3 users which are patient, GP, and specialist (phy
 
 # Project Summary
 
-There are several cases here in Queensland with the fact that patient are left waiting to see a specialist for months. One of the cases is how Danielle Nicholas waited for eight months to be told that she had cancer. This news is from Brisbane Times by Lucy Stone on June 2018 which means the news is recent and not yet solved. Referrals are very important to be noticed especially in the remote areas where people had difficulty to conduct consultation with the specialist. They have to travel in certain distant and make an appointment for consultation. There are many reasons that cause this results, and one of the many is the fact that the referral system is still unstructured and unorganized. This issue has concerned our team, thus, we chose this issue as our domain problem.
+There are several cases here in Queensland with the fact that the patient is left waiting to see a specialist for months. One of the cases is how Danielle Nicholas waited for eight months to be told that she had cancer. This news is from Brisbane Times by Lucy Stone on June 2018 which means the news is recent and not yet solved. Referrals are very important to be noticed especially in the remote areas where people had difficulty to conduct consultation with the specialist. They have to travel in certain distant and make an appointment for a consultation. There are many reasons that cause this results, and one of the many is the fact that the referral system is still unstructured and unorganized. This issue has concerned our team, thus, we chose this issue as our domain problem.
 
-As we have done our research more deeply, we've found insight regarding the referral system that Queensland has at the moment. The detailed research could be found in this design process link, [Research for Easy Referral](https://github.com/deco3500-2018/Pirates-of-Design/wiki/3.-Research-for-Easy-Referral). After all the user testing and research from different literatures and published documents, we have conclude our project features as follows:
+As we have done our research more deeply, we've found insight regarding the referral system that Queensland has at the moment. The detailed research could be found in this design process link, [Research for Easy Referral](https://github.com/deco3500-2018/Pirates-of-Design/wiki/3.-Research-for-Easy-Referral). After all the user testing and research from different kinds of literature and published documents, we have concluded our project features as follows:
 
 1. GP
    * **Create referral.** Creating referral is divided into 3 steps, which are to choose range of dates based on the patient preference, choose the nearest physician based on both GP and patient preference, and create referral detail based on patient information and patient illness at the moment.
-   * **Choose nearest physicians.** Choosing nearest physician could be adjusted based on the patient preference of address.
+   * **Choose nearest physicians.** Choosing the nearest physician could be adjusted based on the patient preference of address.
    * **See Referral History.** Seeing all referral and patient history that the GP has made. GP also could see the status of the referral.
-   * **Chat with physician.** By having a platform to communicate, GP could address the problem with the assigned physician easier. It's also more straightforward and a smooth process to keep track on any communication history. Each referral has its own chat platform.
+   * **Chat with a physician.** By having a platform to communicate, GP could address the problem with the assigned physician easier. It's also more straightforward and a smooth process to keep track of any communication history. Each referral has its own chat platform.
 
 2. Physician
-   * **Approve referral.** By approving referral, it means that the physician is agreeing to the following date that GP and patient choose earlier. Approving referral also makes certainty for patient regarding having the consultation with the physician. 
-   * **Set schedule.** By setting schedule, when GP create the referral, the system will know whether or not the physician is available at the range of dates. However, the system won't put the detail. The website only will display the available physicians.
-   * **See detailed referral.** Referral detail page is very important for physician in order to know the referral description and the patient history. 
-   * **Chat with GP.** By having a platform to communicate, Physician could address the problem with the assigned GP easier. It's also more straightforward and a smooth process to keep track on any communication history. Each referral has its own chat platform.
+   * **Approve referral.** By approving referral, it means that the physician is agreeing to the following date that GP and patient choose earlier. The approving referral also makes certainty for the patient regarding having the consultation with the physician. 
+   * **Set schedule.** By setting a schedule, when GP create the referral, the system will know whether or not the physician is available at the range of dates. However, the system won't put the detail. The website only will display the available physicians.
+   * **See detailed referral.** Referral detail page is very important for a physician in order to know the referral description and patient history. 
+   * **Chat with GP.** By having a platform to communicate, Physician could address the problem with the assigned GP easier. It's also more straightforward and a smooth process to keep track of any communication history. Each referral has its own chat platform.
 
 3. Patient
-   * **Have an appointment from referral.** By having an appointment with the referral, the date and time is set where it guarantee the appointment schedule for patient.
-   * **See referral detail and updates.** By having updates, patient are informed if any changes with the referral is made. 
-   * **Change appointment datetime.** By having a feature to change appointment datetime, patient could be more flexible on making free time in order to see the physician.
-   * **Get notified when time is near.** Having notification on reminding the event will be helpful for patient and decrease the possibility of late appointment.
+   * **Have an appointment from referral.** By having an appointment with the referral, the date and time are set where it guarantees the appointment schedule for the patient.
+   * **See referral detail and updates.** By having updates, the patient is informed if any changes with the referral are made. 
+   * **Change appointment DateTime.** By having a feature to change appointment DateTime, the patient could be more flexible in making free time in order to see the physician.
+   * **Get notified when the time is near.** Having notification on reminding the event will be helpful for the patient and decrease the possibility of late appointment.
 
 ## Social and Mobile technology
 
@@ -51,9 +51,13 @@ The context of social and mobile computing is that the platform will interconnec
 
 * Semantic & Social Relationships: Social software aims to coordinate, collaborate, and communicate through a software/display. The system outcome of this platform will combine three parties that were mentioned above in the target audience sections. Three of them are expected to have an active engagement to the platform where all parties could participate in supporting the creating an appointment based on the referral. By participating, the platform will build relationships between all parties that is based on our main goal. One other important relation is to keep GP and Physician communicate if there is an issue regarding a referral. This communication feature is achieved by providing a platform for both parties to chat. The content that is in the platform is created by both parties combining the patient need.
 
-* Location-based: The mobile software is the technology that travels with individuals. The platform also will support the location awareness where GP could search for the nearest physician from the designated address. For example, an individual live somewhere near Birdsville. Thus, by having this location awareness, GP could recommend patient to have physician near birdsville by searching the physician in this platform. Our team sees the location issue as a very important issue because travel distance become one of the vital barrier issues in rural healthcare. By having this feature, the distance that a patient need to travel is reduced. 
+* Location-based: The mobile software is the technology that travels with individuals. The platform also will support the location awareness where GP could search for the nearest physician from the designated address. For example, an individual lives somewhere near Birdsville. Thus, by having this location awareness, GP could recommend patient to have physician near Birdsville by searching the physician in this platform. Our team sees the location issue as a very important issue because travel distance becomes one of the vital barrier issues in rural healthcare. By having this feature, the distance that a patient needs to travel is reduced. 
 
 ## Theoretical Concept
+
+CSCW - Collaboration Awareness
+
+* Synchronisation & Shared feedback. synchronous communication happened in a centralized architecture which is in the website platform that is hosted by one server website. One example is when users are using the chat feature in our platform. The chat feature aims to make communication between GP and physician easier and quicker. The system also aims to have a painless system where both GP and physician could keep track of their history in each referral. After the user typing and sending the message, another user would automatically receive the message at the same time. This concludes the communication happened synchronously. In the chat page, users could see who is in the chat forum and what is happening. The chat will send notification inside the chat platform if there is a new user in the forum and who is active or inactive at the moment. 
 
 # Process
 
@@ -68,7 +72,7 @@ The process of our progress is divided by 3 sprints.
 
 ### Keyne Oei - 45114551
 
-Attend all meetings outside the contact session. Meet with UQ Centre Health for research. Do research based on literatures and published documents. Make design guidelines. Collaborate on deciding task flow. Collaborate on low fidelity prototype. Make full high fidelity prototype. Make all interactive prototype interfaces including its APIs. Make the brochure and poster. Shooting and editing the promotional video. Make full informative website. Collaborate on final documentation.
+Attend all meetings outside the contact session. Meet with UQ Centre Health for research. Do research based on literature and published documents. Make design guidelines. Collaborate on deciding task flow. Collaborate on low fidelity prototype. Make full high fidelity prototype. Make all interactive prototype interfaces including its APIs. Make the brochure and poster. Shooting and editing the promotional video. Make a full informative website. Collaborate on final documentation.
 
 ### Immanuel Lucky Ndilowe - 44241469
 
