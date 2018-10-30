@@ -9,6 +9,16 @@ The digital mobile prototype is available for the patient.
 
 In this page, we will discuss on every page of our prototypes (Website Interactive Prototype & Mobile Digital Prototype)
 
+## Installation
+
+Follow the instruction to get the code running in your local machine
+1. Download or git clone the repository
+2. Navigate to inside the project folder using terminal
+3. Run ```npm install``` for installing all the project dependencies
+4. Run ```npm install -g nodemon``` for installing all the project dependencies
+5. Then Run ```npm start``` or ```nodemon``` to start the app in your localhost
+6. Go to your browser and go to http://localhost:3000
+
 # GP
 
 ## Create Referral
