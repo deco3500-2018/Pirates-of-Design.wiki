@@ -4,7 +4,7 @@ Our promotional material always starts with us introducing news that relates to 
 
 # Poster
 
-![](https://i.imgur.com/VMt8H3Pr.jpg)
+![](https://github.com/deco3500-2018/Pirates-of-Design/blob/master/poster-01.jpg)
 
 # Brochure
 
