@@ -15,7 +15,7 @@ Follow the instruction to get the code running in your local machine
 1. Download or git clone the repository
 2. Navigate to inside the project folder repository using terminal
 3. Run ```npm install``` for installing all the project dependencies
-4. Run ```npm install -g nodemon``` for installing all the project dependencies
+4. Run ```npm install -g nodemon``` for installing nodemon
 5. Then Run ```npm start``` or ```nodemon``` to start the app in your localhost
 6. Go to your browser and go to http://localhost:3000
 
