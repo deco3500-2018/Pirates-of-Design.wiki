@@ -76,7 +76,7 @@ The process of our progress is divided by 3 sprints.
 
 ### Keyne Oei - 45114551
 
-Attend all meetings outside the contact session. Meet with UQ Centre Health for research. Do research based on literature and published documents. Make design guidelines. Collaborate on deciding task flow. Collaborate on low fidelity prototype. Make full high fidelity prototype. Make all interactive prototype interfaces including its APIs. Make the brochure and poster. Shooting and editing the promotional video. Make a full informative website. Collaborate on final documentation.
+Attend all meetings outside the contact session. Meet with UQ Centre Health for research. Do research based on literature and published documents. Make design guidelines. Collaborate on deciding task flow. Collaborate on low fidelity prototype. Make full high fidelity prototype. Make all interactive prototype interfaces including its APIs. Make the brochure and poster. Shooting and editing the promotional video. Make a full informative website. Collaborate on final documentation. Make most of the final documentation and final iteration. Proof read all the code and documentation.
 
 ### Immanuel Lucky Ndilowe - 44241469
 
