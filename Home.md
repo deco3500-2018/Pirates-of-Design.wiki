@@ -2,6 +2,8 @@ This document shows how our domain problem has been discovered and how ideas are
 
 # Conference poster & Promotional Material
 
+![](https://github.com/deco3500-2018/Pirates-of-Design/blob/master/poster-01.jpg)
+
 The exhibition was conducted at 24th October 2018, from 5.30PM - 7.30PM. EasyReferral booth has 4 promotional material, which are:
 * [Poster](https://github.com/deco3500-2018/Pirates-of-Design/wiki/Conference-poster-&-Promotional-Material)
 * [Informative Website](http://easyreferral.herokuapp.com)
