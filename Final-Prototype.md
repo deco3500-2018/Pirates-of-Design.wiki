@@ -1,5 +1,5 @@
 Our prototype is divided into 3 users which are patient, GP, and specialist (physician).
-The interactive prototype is available in the website which purposed for GP and physician.
+The interactive prototype is available on the website which purposed for GP and physician.
 The digital mobile prototype is available for the patient.
 
 ## TL;DR
@@ -77,7 +77,7 @@ All listed referrals page will show you all the referrals made that relate to th
 
 Link: http://easyreferral.herokuapp.com/gp/profile
 
-The profile is a common feature for the prototype for GP to be able to see their own information in the system. The profile will show basic information including what hospital does the GP belongs to.
+The profile is a common feature for the prototype for GP to be able to see their own information in the system. The profile will show basic information including what the hospital does the GP belongs to.
 
 ***
 
@@ -104,7 +104,7 @@ Add schedule feature is meant to add the ability for a physician to add their ow
 
 Link: http://easyreferral.herokuapp.com/physician/referral
 
-The physician could see all referrals that are related to the Physician. There are 3 section of referrals in this page, which are waiting for approval type referrals, agreed referrals, and all referrals. The page will only show the latest 3 waiting for approval type referrals and also the latest 3 agreed referrals. This is because we would like to keep the page simple and neat for a physician to see. If the physician would like to see all the referrals, the physician will be redirected to another page where it will show all referrals in table method.
+The physician could see all referrals that are related to the Physician. There are 3 section of referrals in this page, which are waiting for approval type referrals, agreed referrals, and all referrals. The page will only show the latest 3 waiting for approval type referrals and also the latest 3 agreed referrals. This is because we would like to keep the page simple and neat for a physician to see. If the physician would like to see all the referrals, the physician will be redirected to another page where it will show all referrals in the table method.
 
 ***
 
@@ -128,7 +128,7 @@ Link: http://easyreferral.herokuapp.com/physician/referral/5bcc1b889a9cbe0015339
 
 Link layout: easyreferral.herokuapp.com/physician/referral/[:ref-id]
 
-The referral details contain all details from patient, GP, physician sides that relate to the referral. It also includes the referral title, urgency level, and its description. From this detail, Physician could see which patient and GP does the referral linked to. Moreover, from the detail page, Physician could see button that will redirect them to the chat page that is based on this referral.
+The referral details contain all details from the patient, GP, physician sides that relate to the referral. It also includes the referral title, urgency level, and its description. From this detail, Physician could see which patient and GP does the referral linked to. Moreover, from the detail page, Physician could see the button that will redirect them to the chat page that is based on this referral.
 
 ***
 
@@ -150,7 +150,7 @@ Link: https://easyreferral.herokuapp.com/chat/5bcc1ae49a9cbe0015339c49
 
 Link layout: easyreferral.herokuapp.com/chat/[:id]
 
-The chat page in this system is divided by referral id. Therefore, each referral has its own chat forum. This decision is made because our group want to make sure GP and Physician could see their chat record easier. The chat page is live and could be used by now in this interactive prototype.
+The chat page in this system is divided by referral id. Therefore, each referral has its own chat forum. This decision is made because our group wants to make sure GP and Physician could see their chat record easier. The chat page is live and could be used by now in this interactive prototype.
 
 ***
 
@@ -160,7 +160,7 @@ The chat page in this system is divided by referral id. Therefore, each referral
 
 Link: http://easyreferral.herokuapp.com/physician/profile
 
-The profile is a common feature for the prototype for Physician to be able to see their own information in the system. The profile will show basic information including what hospital does the GP belongs to.
+The profile is a common feature for the prototype for Physician to be able to see their own information in the system. The profile will show basic information including what the hospital does the GP belongs to.
 
 ***
 
@@ -172,7 +172,7 @@ The profile is a common feature for the prototype for Physician to be able to se
 ## Referral
 Link: https://marvelapp.com/a2g4b81/screen/49259774
 
-After agreeing for a referral/appointment, patient could see the referral list in this page.
+After agreeing for a referral/appointment, the patient could see the referral list on this page.
 
 ***
 
@@ -181,19 +181,19 @@ Link: https://marvelapp.com/a2g4b81/screen/49259773
 
 ***
 
-The referral details contain all details from patient, GP, physician sides that relate to the referral. It also includes the referral title, urgency level, and its description. From this detail, Patient could see which GP and physician does the referral linked to. Moreover, from the detail page, patient could see button that will redirect referral schedule.
+The referral details contain all details from the patient, GP, physician sides that relate to the referral. It also includes the referral title, urgency level, and its description. From this detail, Patient could see which GP and physician do the referral linked to. Moreover, from the detail page, the patient could see a button that will redirect the referral schedule.
 
 ### Referral Schedule
 Link: https://marvelapp.com/a2g4b81/screen/49259776
 
-Referral schedule page aims to give patient the ability to change schedule if there is any urgent matter from the patient side. This page will show the specialist/physician availability at the moment of choosing the schedule.
+Referral schedule page aims to give the patient the ability to change the schedule if there is any urgent matter came from the patient side. This page will show the specialist/physician availability at the moment of choosing the schedule.
 
 ***
 
 ## Notification
 Link: https://marvelapp.com/a2g4b81/screen/49259775
 
-The notification page will show the update information regarding the referral. For example, if a specialist has agreed to the appointment schedule, it will appear as notification on patient side. If the appointment date and time is near, there will be a reminder that notify user the remaining time to see the appointment. 
+The notification page will show the update information regarding the referral. For example, if a specialist has agreed to the appointment schedule, it will appear as a notification on the patient side. If the appointment date and time is near, there will be a reminder that notifies the user the remaining time to see the appointment. 
 
 ***
 
@@ -203,4 +203,4 @@ Link: https://marvelapp.com/a2g4b81/screen/49259778
 ## Settings
 Link: https://marvelapp.com/a2g4b81/screen/49259777
 
-The profile and settings page is common feature for the prototype for patient to be able to see their own information in the system.
+The profile and settings page is a common feature for the prototype for patient to be able to see their own information in the system.
