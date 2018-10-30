@@ -16,7 +16,7 @@ The exhibition was conducted at 24th October 2018, from 5.30PM - 7.30PM. EasyRef
 
 Our prototype is divided into 3 users which are patient, GP, and specialist (physician). The interactive prototype is available on the website which purposed for GP and physician. The digital mobile prototype is available for the patient. 
 
-> All the final prototype detail info could be found in [this page](https://github.com/deco3500-2018/Pirates-of-Design/wiki/Final-Prototype)
+> The details of the final prototype info could be found in [this page](https://github.com/deco3500-2018/Pirates-of-Design/wiki/Final-Prototype)
 
 ## TL;DR
 * GP Interactive prototype could be found in [this website link](http://easyreferral.herokuapp.com/gp) (http://easyreferral.herokuapp.com/gp)
